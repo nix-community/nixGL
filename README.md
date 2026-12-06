@@ -167,9 +167,9 @@ $ nixVulkanIntel program args
 After installing `nixGLIntel` and `nixGLNvidiaBumblebee`.
 
 ```bash
-$ nixGLIntel $(nix run nixpkgs.glxinfo -c glxinfo) | grep -i 'OpenGL version string'
+$ nixGLIntel nix run nixpkgs.glxinfo -c glxinfo | grep -i 'OpenGL version string'
 OpenGL version string: 3.0 Mesa 17.3.3
-$ nixGLNvidiaBumblebee $(nix run nixpkgs.glxinfo -c glxinfo) | grep -i 'OpenGL version string'
+$ nixGLNvidiaBumblebee nix run nixpkgs.glxinfo -c glxinfo | grep -i 'OpenGL version string'
 OpenGL version string: 4.6.0 NVIDIA 390.25
 ```
 
